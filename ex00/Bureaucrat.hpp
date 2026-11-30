@@ -31,7 +31,6 @@ public:
 	void		downGrade();
 	std::string	getName() const;
 	int			getGrade() const;
-
 };
 
 std::ostream& operator<<(std::ostream& os, const Bureaucrat& b);
